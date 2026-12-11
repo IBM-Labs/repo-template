@@ -7,9 +7,9 @@
 <!-- Not always needed, but a scope helps the user understand in a short sentance like below, why this repo exists -->
 ## Scope
 
-The purpose of this project is to provide a template for new open source repositories.
+The purpose of this project is to provide a template for new open source repositories in the IBM-Labs org. These projects are not supported and distributed "as is", without warranties or guarantees.
 
-<!-- A more detailed Usage or detailed explaination of the repository here -->
+<!-- A more detailed Usage or detailed explanation of the repository here -->
 ## Usage
 
 This repository contains some example best practices for open source repositories:
